@@ -21,7 +21,12 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - uses: android-actions/setup-android@v3
+      # خوادم GitHub فيها Android SDK جاهز (ANDROID_HOME مضبوط). نتأكد فقط من المنصّة المطلوبة.
+      - name: Ensure Android platform 35
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null 2>&1 || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "build-tools;35.0.0" >/dev/null 2>&1 || true
+        working-directory: ${{ github.workspace }}
 
       - name: Build debug APK
         run: |
