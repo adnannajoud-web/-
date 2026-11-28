@@ -16,15 +16,22 @@
         android:usesCleartextTraffic="false"
         android:theme="@style/Theme.AirLink">
 
+        <!-- شاشة البداية هي نقطة الدخول -->
         <activity
-            android:name=".MainActivity"
+            android:name=".SplashActivity"
             android:exported="true"
-            android:configChanges="orientation|screenSize|smallestScreenSize|keyboardHidden|screenLayout|uiMode|density"
-            android:launchMode="singleTask">
+            android:theme="@style/Theme.AirLink"
+            android:configChanges="orientation|screenSize|smallestScreenSize|keyboardHidden|screenLayout|uiMode|density">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|smallestScreenSize|keyboardHidden|screenLayout|uiMode|density"
+            android:launchMode="singleTask"/>
     </application>
 </manifest>

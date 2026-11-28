@@ -1,26 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="108dp"
-    android:height="108dp"
-    android:viewportWidth="108"
-    android:viewportHeight="108">
-    <!-- المنطقة الآمنة للأيقونة التكيّفية ~66dp في الوسط -->
-    <path
-        android:fillColor="#00E676"
-        android:pathData="M52.2,42 h3.6 l4.4,34 h-12.4 z" />
-    <path
-        android:strokeColor="#00E676"
-        android:strokeWidth="4.5"
-        android:strokeLineCap="round"
-        android:fillColor="#00000000"
-        android:pathData="M42,50 a15,15 0 0 1 24,0" />
-    <path
-        android:strokeColor="#5AE0A0"
-        android:strokeWidth="4.5"
-        android:strokeLineCap="round"
-        android:fillColor="#00000000"
-        android:pathData="M35.5,43 a24,24 0 0 1 37,0" />
-    <path
-        android:fillColor="#00E676"
-        android:pathData="M54,33 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- علامة الإشارة داخل المنطقة الآمنة للأيقونة التكيّفية -->
+    <path android:pathData="M21,38 Q54,2 87,38" android:strokeColor="#2CEE92"
+        android:strokeWidth="5.6" android:strokeLineCap="round" android:fillColor="#00000000"/>
+    <path android:pathData="M30,44 Q54,13 78,44" android:strokeColor="#00E676"
+        android:strokeWidth="6" android:strokeLineCap="round" android:fillColor="#00000000"/>
+    <path android:pathData="M40,51 Q54,32 68,51" android:strokeColor="#00E676"
+        android:strokeWidth="6.4" android:strokeLineCap="round" android:fillColor="#00000000"/>
+    <path android:pathData="M54,63 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"
+        android:fillColor="#00E676"/>
 </vector>

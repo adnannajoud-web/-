@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">AirLink</string>
+    <string name="splash_tagline">Wireless Link Planner</string>
+    <string name="splash_modes">PtP · PtMP · Field</string>
+    <string name="splash_designed_by">DESIGNED BY</string>
+    <string name="author">E.aboali</string>
+    <string name="office_name">مكتب الاتصالات والشبكات</string>
 </resources>
