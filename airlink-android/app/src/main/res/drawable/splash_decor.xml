@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="412dp" android:height="892dp"
+    android:viewportWidth="412" android:viewportHeight="892">
+    <!-- شبكة مخطّطات خفيفة -->
+    <path android:pathData="M86,0 V892 M120,0 V892 M292,0 V892 M326,0 V892"
+        android:strokeColor="#DCEDF8" android:strokeWidth="1"/>
+    <path android:pathData="M0,120 H412 M0,170 H412 M0,210 H412"
+        android:strokeColor="#DCEDF8" android:strokeWidth="1"/>
+    <!-- خطوط كنتور بالأسفل -->
+    <path android:pathData="M0,706 C110,676 150,728 210,716 C285,700 330,740 412,718"
+        android:strokeColor="#CFE6F6" android:strokeWidth="1.1" android:fillColor="#00000000"/>
+    <path android:pathData="M0,744 C120,718 160,766 236,750 C300,736 350,768 412,756"
+        android:strokeColor="#D4E9F7" android:strokeWidth="1.1" android:fillColor="#00000000"/>
+    <path android:pathData="M0,784 C96,762 150,804 214,790 C292,772 340,806 412,794"
+        android:strokeColor="#DAECF8" android:strokeWidth="1.1" android:fillColor="#00000000"/>
+</vector>

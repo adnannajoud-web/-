@@ -32,7 +32,7 @@ public class SplashActivity extends AppCompatActivity {
         int cut = s.toLowerCase().indexOf("link");
         if (cut >= 0) {
             SpannableString sp = new SpannableString(s);
-            sp.setSpan(new ForegroundColorSpan(0xFF00E676), cut, cut + 4,
+            sp.setSpan(new ForegroundColorSpan(0xFF0277BD), cut, cut + 4,
                     Spannable.SPAN_EXCLUSIVE_EXCLUSIVE);
             word.setText(sp);
         }
