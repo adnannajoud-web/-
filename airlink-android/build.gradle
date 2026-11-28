@@ -1,0 +1,4 @@
+// الإضافات تُنزَّل من مستودع Google (على جهازك) عند أول مزامنة — ليست في المشروع
+plugins {
+    id 'com.android.application' version '8.7.3' apply false
+}

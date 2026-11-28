@@ -1,0 +1,52 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.eaboali.airlink'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.eaboali.airlink"
+        minSdk 26          // أندرويد 8.0 فما فوق — لضمان WebView حديث يدعم crypto.subtle وOffscreenCanvas
+        targetSdk 35
+        versionCode 1
+        versionName "7.14"
+        resourceConfigurations += ['ar', 'en']
+    }
+
+    // ── التوقيع للإصدار ──
+    // لا تضع أي كلمة مرور داخل المشروع. أنشئ مفتاحك كما في BUILD.md واحفظه خارج المشروع،
+    // ثم مرّر القيم عبر متغيّرات البيئة وأزل التعليق عن هذا القسم وعن signingConfig تحت release.
+    // signingConfigs {
+    //     release {
+    //         storeFile file(System.getenv("AIRLINK_KEYSTORE"))
+    //         storePassword System.getenv("AIRLINK_STORE_PW")
+    //         keyAlias System.getenv("AIRLINK_KEY_ALIAS")
+    //         keyPassword System.getenv("AIRLINK_KEY_PW")
+    //     }
+    // }
+
+    buildTypes {
+        release {
+            minifyEnabled true          // R8: حذف غير المستعمل + تعمية أسماء القشرة
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            // signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    packagingOptions {
+        // ملف التطبيق مضغوط مسبقاً؟ لا — نتركه كما هو داخل assets
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'androidx.webkit:webkit:1.12.1'
+}
