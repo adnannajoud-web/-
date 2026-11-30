@@ -20,7 +20,7 @@
         <activity
             android:name=".SplashActivity"
             android:exported="true"
-            android:theme="@style/Theme.AirLink"
+            android:theme="@style/Theme.AirLink.Splash"
             android:configChanges="orientation|screenSize|smallestScreenSize|keyboardHidden|screenLayout|uiMode|density">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>

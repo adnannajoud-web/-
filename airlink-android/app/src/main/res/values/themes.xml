@@ -1,11 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- سمة فاتحة بهوية AirLink الزرقاء (نفس ألوان التطبيق) -->
+    <!-- سمة التطبيق (فاتحة بهوية AirLink الزرقاء) -->
     <style name="Theme.AirLink" parent="Theme.AppCompat.Light.NoActionBar">
         <item name="android:windowBackground">#F3F9FD</item>
-        <item name="android:statusBarColor">#FFFFFF</item>
-        <item name="android:navigationBarColor">#FFFFFF</item>
-        <item name="android:windowLightStatusBar">true</item>
-        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#0277BD</item>
+        <item name="android:navigationBarColor">#0B1016</item>
+    </style>
+    <!-- شاشة البداية: خلفية زرقاء غامقة تطابق أعلى الصورة (بلا وميض) -->
+    <style name="Theme.AirLink.Splash" parent="Theme.AirLink">
+        <item name="android:windowBackground">#011C43</item>
+        <item name="android:statusBarColor">#011C43</item>
+        <item name="android:navigationBarColor">#011C43</item>
     </style>
 </resources>

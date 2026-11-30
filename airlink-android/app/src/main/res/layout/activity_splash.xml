@@ -2,150 +2,21 @@
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F3F9FD">
+    android:background="#011C43">
 
-    <!-- شبكة وكنتور خفيفة -->
     <ImageView
+        android:id="@+id/bg"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:scaleType="fitXY"
-        android:alpha="0.8"
-        android:src="@drawable/splash_decor"
-        android:contentDescription="@null" />
+        android:scaleType="centerCrop"
+        android:src="@drawable/splash_bg"
+        android:contentDescription="@string/app_name" />
 
-    <!-- توهّج أزرق خلف الشعار -->
-    <View
-        android:layout_width="320dp"
-        android:layout_height="320dp"
-        android:layout_gravity="center_horizontal|top"
-        android:layout_marginTop="128dp"
-        android:background="@drawable/splash_glow" />
-
-    <!-- شريط العلامة بالأعلى -->
-    <View
-        android:layout_width="match_parent"
-        android:layout_height="4dp"
-        android:layout_gravity="top"
-        android:background="@drawable/splash_accent" />
-
-    <!-- المحتوى الرئيسي -->
-    <LinearLayout
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_gravity="center"
-        android:orientation="vertical"
-        android:gravity="center_horizontal"
-        android:paddingBottom="64dp">
-
-        <FrameLayout
-            android:id="@+id/badge"
-            android:layout_width="100dp"
-            android:layout_height="100dp"
-            android:background="@drawable/logo_badge_blue"
-            android:elevation="12dp">
-            <ImageView
-                android:layout_width="60dp"
-                android:layout_height="60dp"
-                android:layout_gravity="center"
-                android:src="@drawable/ic_airlink_mark"
-                android:contentDescription="@string/app_name" />
-        </FrameLayout>
-
-        <TextView
-            android:id="@+id/wordmark"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="28dp"
-            android:text="@string/app_name"
-            android:textColor="#1E2A32"
-            android:textSize="41sp"
-            android:textStyle="bold"
-            android:letterSpacing="0.02"
-            android:includeFontPadding="false" />
-
-        <View
-            android:id="@+id/accent"
-            android:layout_width="54dp"
-            android:layout_height="3dp"
-            android:layout_marginTop="12dp"
-            android:background="@drawable/splash_accent" />
-
-        <TextView
-            android:id="@+id/tagline1"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:text="@string/splash_tagline"
-            android:textColor="#51677A"
-            android:textSize="13sp"
-            android:letterSpacing="0.03" />
-
-        <TextView
-            android:id="@+id/tagline2"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="9dp"
-            android:text="@string/splash_modes"
-            android:textColor="#8AA3B2"
-            android:textSize="10sp"
-            android:letterSpacing="0.2" />
-
-        <LinearLayout
-            android:id="@+id/dots"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="30dp"
-            android:orientation="horizontal"
-            android:gravity="center">
-            <View android:layout_width="6dp" android:layout_height="6dp"
-                android:layout_marginHorizontal="5dp" android:background="@drawable/dot" android:alpha="1"/>
-            <View android:layout_width="6dp" android:layout_height="6dp"
-                android:layout_marginHorizontal="5dp" android:background="@drawable/dot" android:alpha="0.5"/>
-            <View android:layout_width="6dp" android:layout_height="6dp"
-                android:layout_marginHorizontal="5dp" android:background="@drawable/dot" android:alpha="0.28"/>
-        </LinearLayout>
-    </LinearLayout>
-
-    <!-- التوقيع بالأسفل -->
-    <LinearLayout
-        android:id="@+id/signature"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+    <ProgressBar
+        android:id="@+id/spin"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
         android:layout_gravity="bottom|center_horizontal"
-        android:layout_marginBottom="38dp"
-        android:orientation="vertical"
-        android:gravity="center_horizontal">
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/splash_designed_by"
-            android:textColor="#90A4AE"
-            android:textSize="9sp"
-            android:letterSpacing="0.3" />
-
-        <View
-            android:layout_width="48dp"
-            android:layout_height="1dp"
-            android:layout_marginTop="10dp"
-            android:layout_marginBottom="10dp"
-            android:background="#CFDCE6" />
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/author"
-            android:textColor="#01579B"
-            android:textSize="19sp"
-            android:textStyle="bold"
-            android:letterSpacing="0.05" />
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="5dp"
-            android:text="@string/office_name"
-            android:textColor="#5E7686"
-            android:textSize="11sp" />
-    </LinearLayout>
+        android:layout_marginBottom="56dp"
+        android:indeterminateTint="#CFE8FF" />
 </FrameLayout>
